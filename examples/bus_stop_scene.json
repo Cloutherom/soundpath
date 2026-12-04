@@ -1,0 +1,43 @@
+{
+  "scene_id": "example-bus-stop-001",
+  "description": "Тротуар у остановки рядом с входом в метро. Пример выхода этапа распознавания (детекция + OCR).",
+  "camera": { "source": "phone", "heading_deg": 0 },
+  "objects": [
+    {
+      "id": "stop-1",
+      "type": "stop",
+      "label": "Площадь Победы",
+      "routes": ["5", "12", "38"],
+      "bearing_deg": -30,
+      "distance_m": 15
+    },
+    {
+      "id": "light-1",
+      "type": "traffic_light",
+      "state": "red",
+      "bearing_deg": 0,
+      "distance_m": 8
+    },
+    {
+      "id": "crossing-1",
+      "type": "crossing",
+      "label": "пешеходный переход со звуковым сигналом",
+      "bearing_deg": 5,
+      "distance_m": 9
+    },
+    {
+      "id": "scooter-1",
+      "type": "scooter",
+      "label": "самокат на тротуаре",
+      "bearing_deg": 30,
+      "distance_m": 2
+    },
+    {
+      "id": "notice-1",
+      "type": "notice",
+      "text": "Вход в метро закрыт, обход справа",
+      "bearing_deg": 60,
+      "distance_m": 20
+    }
+  ]
+}
